@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with Web Development",
+    "author": "Admin",
+    "date": "2026-01-01",
+    "content": "Web development is the process of building websites and web applications. It includes frontend and backend development. Beginners should start with HTML, CSS, and JavaScript, then move to frameworks like React and Node.js.",
+    "tags": ["web development", "beginner", "html", "css", "javascript"]
+  },
+  {
+    "id": 2,
+    "title": "Why Learn JavaScript in 2026",
+    "author": "Admin",
+    "date": "2026-01-05",
+    "content": "JavaScript is one of the most powerful programming languages used for building interactive websites. It is essential for frontend development and also used in backend with Node.js.",
+    "tags": ["javascript", "programming", "frontend"]
+  },
+  {
+    "id": 3,
+    "title": "Frontend vs Backend Development",
+    "author": "Admin",
+    "date": "2026-01-10",
+    "content": "Frontend deals with UI/UX and what users see, while backend handles server, database, and logic. Both are important for full-stack development.",
+    "tags": ["frontend", "backend", "fullstack"]
+  },
+  {
+    "id": 4,
+    "title": "How to Become a Full Stack Developer",
+    "author": "Admin",
+    "date": "2026-01-12",
+    "content": "To become a full stack developer, learn HTML, CSS, JavaScript, React for frontend and Node.js, Express, MongoDB for backend.",
+    "tags": ["fullstack", "career", "web development"]
+  },
+  {
+    "id": 5,
+    "title": "Benefits of Learning React",
+    "author": "Admin",
+    "date": "2026-01-15",
+    "content": "React is a popular frontend library that helps build fast and reusable UI components. It is widely used in modern web applications.",
+    "tags": ["react", "frontend", "javascript"]
+  },
+  {
+    "id": 6,
+    "title": "Introduction to Node.js",
+    "author": "Admin",
+    "date": "2026-01-18",
+    "content": "Node.js allows JavaScript to run on the server side. It is fast, scalable, and widely used for backend development.",
+    "tags": ["nodejs", "backend", "javascript"]
+  },
+  {
+    "id": 7,
+    "title": "What is Express.js?",
+    "author": "Admin",
+    "date": "2026-01-20",
+    "content": "Express.js is a minimal and flexible Node.js framework used to build APIs and web servers easily.",
+    "tags": ["express", "nodejs", "backend"]
+  },
+  {
+    "id": 8,
+    "title": "Understanding REST APIs",
+    "author": "Admin",
+    "date": "2026-01-22",
+    "content": "REST APIs allow communication between client and server using HTTP methods like GET, POST, PUT, DELETE.",
+    "tags": ["api", "rest", "backend"]
+  },
+  {
+    "id": 9,
+    "title": "MongoDB Basics for Beginners",
+    "author": "Admin",
+    "date": "2026-01-25",
+    "content": "MongoDB is a NoSQL database that stores data in JSON-like documents. It is flexible and scalable.",
+    "tags": ["mongodb", "database", "backend"]
+  },
+  {
+    "id": 10,
+    "title": "Tips to Become a Better Developer",
+    "author": "Admin",
+    "date": "2026-01-28",
+    "content": "Practice coding daily, build real projects, learn Git, and stay consistent. Focus on problem solving rather than memorizing syntax.",
+    "tags": ["developer", "career", "coding"]
+  }
+]

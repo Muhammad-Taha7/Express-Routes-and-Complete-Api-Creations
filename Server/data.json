@@ -1,0 +1,70 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "iPhone 14",
+      "brand": "Apple",
+      "price": 320000,
+      "currency": "PKR",
+      "stock": 12,
+      "rating": 4.8,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-14-finish-select-202209-6-1inch-midnight",
+      "description": "Apple A15 Bionic chip, dual camera system."
+    },
+    {
+      "id": 2,
+      "name": "iPhone 13",
+      "brand": "Apple",
+      "price": 260000,
+      "currency": "PKR",
+      "stock": 10,
+      "rating": 4.7,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-13-finish-select-202207-midnight",
+      "description": "Fast performance with A15 chip and great camera."
+    },
+    {
+      "id": 3,
+      "name": "iPhone 12",
+      "brand": "Apple",
+      "price": 210000,
+      "currency": "PKR",
+      "stock": 8,
+      "rating": 4.6,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-12-finish-unselect-gallery-1-202207",
+      "description": "Reliable performance with A14 Bionic chip."
+    },
+    {
+      "id": 4,
+      "name": "Samsung Galaxy S23",
+      "brand": "Samsung",
+      "price": 280000,
+      "currency": "PKR",
+      "stock": 9,
+      "rating": 4.7,
+      "image": "https://images.samsung.com/is/image/samsung/p6pim/pk/2302/gallery/pk-galaxy-s23-s911-446945-sm-s911bzkdmea-thumb-534868692",
+      "description": "Snapdragon 8 Gen 2 flagship performance."
+    },
+    {
+      "id": 5,
+      "name": "Samsung Galaxy S22",
+      "brand": "Samsung",
+      "price": 240000,
+      "currency": "PKR",
+      "stock": 7,
+      "rating": 4.6,
+      "image": "https://images.samsung.com/is/image/samsung/p6pim/pk/sm-s901ezgdmea/gallery/pk-galaxy-s22-s901-412997-sm-s901ezgdmea-thumb-530944220",
+      "description": "Premium design with strong performance."
+    },
+    {
+      "id": 6,
+      "name": "Samsung A54",
+      "brand": "Samsung",
+      "price": 110000,
+      "currency": "PKR",
+      "stock": 20,
+      "rating": 4.5,
+      "image": "https://images.samsung.com/is/image/samsung/p6pim/pk/sm-a546ezkdmea/gallery/pk-galaxy-a54-5g-sm-a546-sm-a546ezkdmea-thumb-535193688",
+      "description": "Mid-range phone with good camera and battery."
+    }
+  ]
+}
